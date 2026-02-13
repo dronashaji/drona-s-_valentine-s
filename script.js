@@ -6,10 +6,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const bgLayer = document.querySelector(".bg-slideshow");
 
     const backgrounds = [
-      "./images/PIC1.jpeg",
-      "./images/PIC2.jpeg",
-      "./images/PIC3.jpeg",
-      "./images/PIC4.jpeg",
+      "./images/img1.jpeg",
+      "./images/img2.jpeg",
+      "./images/img3.jpeg",
+      "./images/img4.jpeg",
      
     ];
 
